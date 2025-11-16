@@ -1,0 +1,8 @@
+date,asset_id,price,volume,source
+2025-01-02,AAPL,180.2,10000,market_feed
+2025-01-02,AAPL,179.9,9500,backup_feed
+2025-01-02,MSFT,305.5,8000,market_feed
+2025-01-03,AAPL,181.1,11000,market_feed
+2025-01-03,AAPL,0.0,9000,backup_feed
+2025-01-03,MSFT,-10.0,7000,backup_feed
+2025-01-03,GOOG,130.5,12000,market_feed
