@@ -1,0 +1,7 @@
+dagster
+dagster-webserver
+pyspark==3.5.0
+delta-spark==3.2.0
+s3fs
+boto3
+python-dotenv

@@ -1,0 +1,9 @@
+s3:
+  endpoint: "http://localhost:9000"
+  access_key: "${MINIO_ROOT_USER}"
+  secret_key: "${MINIO_ROOT_PASSWORD}"
+  bucket: "lakehouse"
+
+paths:
+  market_data: "data/market_data.csv"
+  positions: "data/positions.csv"
